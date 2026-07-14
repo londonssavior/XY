@@ -1,0 +1,7 @@
+services:
+  goofish-discord-bot:
+    build: .
+    container_name: goofish-discord-bot
+    restart: unless-stopped
+    env_file:
+      - .env
